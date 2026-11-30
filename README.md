@@ -11,8 +11,8 @@
 - [Goals and Audience](#-goals-and-audience)
 - [Start Here](#-start-here)
 - Daily Breakdown
-  - [Day 1-7: Network+](#day-1-7-network) - Day 15 - NOT DONE
-  - [Day 8-14: Security+](#day-8-14-security) - Day 24
+  - [Day 1-7: Network+](#day-1-7-network) - Day 15 
+  - [Day 8-14: Security+](#day-8-14-security) - Day 25
   - [Day 15-28: Linux](#day-15-28-linux) - Day 7
   - [Day 29-42: Python](#day-29-42-python)
   - [Day 43-56: Traffic Analysis](#day-43-56-traffic-analysis)
