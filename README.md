@@ -12,7 +12,7 @@
 - [Start Here](#-start-here)
 - Daily Breakdown
   - [Day 1-7: Network+](#day-1-7-network) - Day 15 
-  - [Day 8-14: Security+](#day-8-14-security) - Day 16
+  - [Day 8-14: Security+](#day-8-14-security) - Day 17
   - [Day 15-28: Linux](#day-15-28-linux) - Day 8
   - [Day 29-42: Python](#day-29-42-python)
   - [Day 43-56: Traffic Analysis](#day-43-56-traffic-analysis)
